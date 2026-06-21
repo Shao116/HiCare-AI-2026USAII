@@ -1,0 +1,7 @@
+lightrag-hku
+nest-asyncio
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+httpx

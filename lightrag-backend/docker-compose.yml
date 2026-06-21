@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  fedcomply-rag:
+    build: .
+    container_name: lightrag_backend
+    volumes:
+      - .:/app  # 将当前目录映射进容器，这样你用 Cursor 改代码，容器里实时生效
+    environment:
+      # 让容器能够访问宿主机(Mac)的 Ollama
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    ports:
+      - "8000:8000" # 留给后期接前端用

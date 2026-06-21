@@ -1,0 +1,59 @@
+{
+  "doc-d1514e5da06027bcdd1eb6d4c1a654ab": {
+    "status": "processed",
+    "content_summary": "USDA is an Equal Opportunity Provider, Employer and Lender \n \nFood and \nNutrition \nService \n \nPark Office  \nCenter \n \n3101 Park \nCenter Drive \nAlexandria \nVA  22302 \nDATE: \nFebruary 4, 2019 \n \n \nSUBJECT:  Commodity Supplemental Food Program (CSFP): I...",
+    "content_length": 6006,
+    "created_at": "2026-06-20T18:01:11.785722+00:00",
+    "updated_at": "2026-06-20T18:02:30.326585+00:00",
+    "file_path": "income-guidelines.pdf",
+    "track_id": "insert_20260620_180111_0439c78c",
+    "content_hash": "d163decf29862a30a14e7fb1d3bd086a",
+    "metadata": {
+      "parse_start_time": 1781978471,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1781978471,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1781978471,
+      "process_end_time": 1781978550,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 2,
+    "chunks_list": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000",
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ]
+  },
+  "doc-847c14f398ad031f8dee8be5972672e6": {
+    "status": "processed",
+    "content_summary": "(A) What is the general standard for anticipating income?\nFor the purpose of determining the supplemental nutrition assistance program\n(SNAP) assistance group's (AG's) eligibility and monthly benefit, the county agency\nis to take into account the inc...",
+    "content_length": 23318,
+    "created_at": "2026-06-20T22:28:45.422691+00:00",
+    "updated_at": "2026-06-20T22:40:05.148305+00:00",
+    "file_path": "5101$4-4-31_20260401.pdf",
+    "track_id": "insert_20260620_222845_e7b29af1",
+    "content_hash": "55a29a4ddbc3b49856d33c0056f6117f",
+    "metadata": {
+      "parse_start_time": 1781994525,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1781994525,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1781994525,
+      "process_end_time": 1781995205,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 5,
+    "chunks_list": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ]
+  }
+}

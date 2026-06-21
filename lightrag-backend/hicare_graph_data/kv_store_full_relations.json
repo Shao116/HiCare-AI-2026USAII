@@ -1,0 +1,110 @@
+{
+  "doc-d1514e5da06027bcdd1eb6d4c1a654ab": {
+    "relation_pairs": [
+      [
+        "CSFP State agencies",
+        "Federal Poverty Guidelines"
+      ],
+      [
+        "CSFP State agencies",
+        "WIC State agency"
+      ],
+      [
+        "Federal Poverty Guidelines",
+        "HAWAII*"
+      ],
+      [
+        "ALASKA*",
+        "Federal Poverty Guidelines"
+      ],
+      [
+        "ALASKA*",
+        "CSFP State agencies"
+      ],
+      [
+        "CSFP State agencies",
+        "HAWAII*"
+      ]
+    ],
+    "count": 6,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "doc-d1514e5da06027bcdd1eb6d4c1a654ab"
+  },
+  "doc-847c14f398ad031f8dee8be5972672e6": {
+    "relation_pairs": [
+      [
+        "county agency",
+        "destitute AGs"
+      ],
+      [
+        "Administrative Code",
+        "County Agency"
+      ],
+      [
+        "AG",
+        "county agency"
+      ],
+      [
+        "Ohio Administrative Code",
+        "Rule 5101:4-4-31 Food assistance: anticipating income."
+      ],
+      [
+        "AG (Authorized Representative)",
+        "County Agency"
+      ],
+      [
+        "Public or Private Insurance Coverage",
+        "Recipient's Medical Condition"
+      ],
+      [
+        "Rule 5101:4-4-31 Food assistance: anticipating income.",
+        "past income"
+      ],
+      [
+        "AG",
+        "Administrative Code"
+      ],
+      [
+        "AG",
+        "SNAP"
+      ],
+      [
+        "AG",
+        "County Agency"
+      ],
+      [
+        "County Agency",
+        "SNAP"
+      ],
+      [
+        "AG (Authorized Representative)",
+        "Gross Income Standard"
+      ],
+      [
+        "Administrative Code",
+        "SNAP"
+      ],
+      [
+        "AG (Authorized Representative)",
+        "Net Income Standard"
+      ],
+      [
+        "Administrative Code",
+        "Authorized Representative (AG)"
+      ],
+      [
+        "AG",
+        "certification period"
+      ],
+      [
+        "county agency",
+        "past income"
+      ]
+    ],
+    "count": 17,
+    "create_time": 1781995205,
+    "update_time": 1781995205,
+    "_id": "doc-847c14f398ad031f8dee8be5972672e6"
+  }
+}

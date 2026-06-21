@@ -1,0 +1,1011 @@
+{
+  "Network Telemetry": {
+    "chunk_ids": [
+      "doc-18c5c9d771d17173652bfefcdad72f5d-chunk-003"
+    ],
+    "count": 1,
+    "updated_at": 1781977718,
+    "update_time": 1781977718,
+    "_id": "Network Telemetry"
+  },
+  "Automated Test Suites": {
+    "chunk_ids": [
+      "doc-18c5c9d771d17173652bfefcdad72f5d-chunk-003"
+    ],
+    "count": 1,
+    "updated_at": 1781977718,
+    "update_time": 1781977718,
+    "_id": "Automated Test Suites"
+  },
+  "USDA": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "USDA"
+  },
+  "Food and Nutrition Service": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Food and Nutrition Service"
+  },
+  "Park Office Center": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Park Office Center"
+  },
+  "Laura Castro": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Laura Castro"
+  },
+  "NERO, SERO, SWRO, WRO": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "NERO, SERO, SWRO, WRO"
+  },
+  "Maro, MPRO, MWRO": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Maro, MPRO, MWRO"
+  },
+  "Hawaii": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Hawaii"
+  },
+  "Alaska": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Alaska"
+  },
+  "Food Distribution Division": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Food Distribution Division"
+  },
+  "Federal Poverty Guidelines": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Federal Poverty Guidelines"
+  },
+  "Household Size": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Household Size"
+  },
+  "Annual": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Annual"
+  },
+  "Monthly": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Monthly"
+  },
+  "Weekly": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Weekly"
+  },
+  "CSFP State agencies": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "CSFP State agencies"
+  },
+  "Elderly - 130%": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Elderly - 130%"
+  },
+  "Children - 185%": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "Children - 185%"
+  },
+  "HAWAII*": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "HAWAII*"
+  },
+  "ALASKA*": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "ALASKA*"
+  },
+  "2,790": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "2,790"
+  },
+  "644": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "644"
+  },
+  "30,170": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "30,170"
+  },
+  "55,815": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "55,815"
+  },
+  "4,652": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "4,652"
+  },
+  "1,074": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "1,074"
+  },
+  "39,221": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "39,221"
+  },
+  "3,269": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "3,269"
+  },
+  "755": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "755"
+  },
+  "6……….": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "6………."
+  },
+  "WIC State agency": {
+    "chunk_ids": [
+      "doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781978550,
+    "update_time": 1781978550,
+    "_id": "WIC State agency"
+  },
+  "AGs": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 2,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "AGs"
+  },
+  "County Agency": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 3,
+    "update_time": 1782005343,
+    "_id": "County Agency"
+  },
+  "Contract or Self-Employment AGs": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Contract or Self-Employment AGs"
+  },
+  "School Employees": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "School Employees"
+  },
+  "Share Croppers": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Share Croppers"
+  },
+  "Migrant Farm Workers": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Migrant Farm Workers"
+  },
+  "Excluded Vendor Payments": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Excluded Vendor Payments"
+  },
+  "Allowable Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Allowable Medical Expenses"
+  },
+  "Public or Private Insurance Coverage": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 2,
+    "update_time": 1781995138,
+    "_id": "Public or Private Insurance Coverage"
+  },
+  "Administrative Code": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 4,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Administrative Code"
+  },
+  "Excluded Income": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Excluded Income"
+  },
+  "Allowed Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Allowed Medical Expenses"
+  },
+  "Vendor Payments": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Vendor Payments"
+  },
+  "Reimbursable Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Reimbursable Medical Expenses"
+  },
+  "Federally Authorized Demonstration Projects": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-001"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Federally Authorized Demonstration Projects"
+  },
+  "AG": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 4,
+    "update_time": 1782005343,
+    "_id": "AG"
+  },
+  "SNAP": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 2,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP"
+  },
+  "Net Income": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Income"
+  },
+  "Day of the Month": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Day of the Month"
+  },
+  "Rule 5101:4-6-09": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-6-09"
+  },
+  "Cents": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Cents"
+  },
+  "Mandatory Verifications": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-004"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Mandatory Verifications"
+  },
+  "Ohio Administrative Code": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Ohio Administrative Code"
+  },
+  "Rule 5101:4-4-31 Food assistance: anticipating income.": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-4-31 Food assistance: anticipating income."
+  },
+  "county agency": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "county agency"
+  },
+  "past income": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "past income"
+  },
+  "certification period": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "certification period"
+  },
+  "destitute AGs": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "destitute AGs"
+  },
+  "Gross Income Standard": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 2,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Income Standard"
+  },
+  "Net Income Standard": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003",
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 2,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Income Standard"
+  },
+  "Excess Medical Deduction": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Excess Medical Deduction"
+  },
+  "Dependent Care Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Dependent Care Expenses"
+  },
+  "Legally Obligated Child Support Payments": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Legally Obligated Child Support Payments"
+  },
+  "Standard Homeless Shelter Deduction Amount": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Standard Homeless Shelter Deduction Amount"
+  },
+  "Excess Shelter Cost": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Excess Shelter Cost"
+  },
+  "Food Assistance Certification Handbook": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-003"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Food Assistance Certification Handbook"
+  },
+  "snap": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "snap"
+  },
+  "Rule 5101:4-2-02": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-2-02"
+  },
+  "Rule 5101:4-4-31": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-4-31"
+  },
+  "Rule 5101:4-7-01": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-7-01"
+  },
+  "Gross Monthly Income": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Monthly Income"
+  },
+  "Net Monthly Income": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Monthly Income"
+  },
+  "SNAP One Hundred Thirty Percent Gross Income Standard": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Gross Income Standard"
+  },
+  "One-time-only Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "One-time-only Medical Expenses"
+  },
+  "Rule 5101:4-1-03": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-1-03"
+  },
+  "Supplemental Nutrition Assistance Program (SNAP)": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Supplemental Nutrition Assistance Program (SNAP)"
+  },
+  "Certification Period": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Certification Period"
+  },
+  "Gross Income Standard for the Appropriate AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Income Standard for the Appropriate AG Size"
+  },
+  "Net Income Standard for the Appropriate AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Income Standard for the Appropriate AG Size"
+  },
+  "SNAP One Hundred Thirty Percent Gross Income or Net Income Standard": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Gross Income or Net Income Standard"
+  },
+  "Rule 5101:4-2-02 of the Administrative Code": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Rule 5101:4-2-02 of the Administrative Code"
+  },
+  "One-Time-Only Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "One-Time-Only Medical Expenses"
+  },
+  "SNAP One Hundred Thirty Percent Net Income Standard": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Net Income Standard"
+  },
+  "Gross Monthly Income of AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Monthly Income of AG Size"
+  },
+  "Net Monthly Income of AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Monthly Income of AG Size"
+  },
+  "SNAP Gross Income Standard for Appropriate AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Gross Income Standard for Appropriate AG Size"
+  },
+  "SNAP Net Income Standard for Appropriate AG Size": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Net Income Standard for Appropriate AG Size"
+  },
+  "Certification Period for AG Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Certification Period for AG Medical Expenses"
+  },
+  "Gross Income Standard for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Income Standard for AG Size of 1-2 People"
+  },
+  "Net Income Standard for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Income Standard for AG Size of 1-2 People"
+  },
+  "SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 3 or More People"
+  },
+  "SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 3 or More People"
+  },
+  "Gross Monthly Income for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Monthly Income for AG Size of 1-2 People"
+  },
+  "Net Monthly Income for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Monthly Income for AG Size of 1-2 People"
+  },
+  "SNAP Gross Income Standard for Appropriate AG Size for 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Gross Income Standard for Appropriate AG Size for 3 or More People"
+  },
+  "SNAP Net Income Standard for Appropriate AG Size for 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Net Income Standard for Appropriate AG Size for 3 or More People"
+  },
+  "Certification Period for AG Size of 1-2 People Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Certification Period for AG Size of 1-2 People Medical Expenses"
+  },
+  "Gross Income Standard for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Income Standard for AG Size of 3 or More People"
+  },
+  "Net Income Standard for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Income Standard for AG Size of 3 or More People"
+  },
+  "SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 1-2 People"
+  },
+  "SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 1-2 People"
+  },
+  "Gross Monthly Income for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Gross Monthly Income for AG Size of 3 or More People"
+  },
+  "Net Monthly Income for AG Size of 3 or More People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Net Monthly Income for AG Size of 3 or More People"
+  },
+  "SNAP Gross Income Standard for Appropriate AG Size for 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Gross Income Standard for Appropriate AG Size for 1-2 People"
+  },
+  "SNAP Net Income Standard for Appropriate AG Size for 1-2 People": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "SNAP Net Income Standard for Appropriate AG Size for 1-2 People"
+  },
+  "Certification Period for AG Size of 3 or More People Medical Expenses": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Certification Period for AG Size of 3 or More People Medical Expenses"
+  },
+  "Recipient's Medical Condition": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Recipient's Medical Condition"
+  },
+  "Authorized Representative (AG)": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995138,
+    "update_time": 1781995138,
+    "_id": "Authorized Representative (AG)"
+  },
+  "AG (Authorized Representative)": {
+    "chunk_ids": [
+      "doc-847c14f398ad031f8dee8be5972672e6-chunk-002"
+    ],
+    "count": 1,
+    "create_time": 1781995205,
+    "update_time": 1781995205,
+    "_id": "AG (Authorized Representative)"
+  }
+}

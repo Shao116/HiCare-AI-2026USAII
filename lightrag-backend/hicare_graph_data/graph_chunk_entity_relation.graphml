@@ -1,0 +1,1254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d16" for="edge" attr.name="target" attr.type="string" />
+  <key id="d15" for="edge" attr.name="source" attr.type="string" />
+  <key id="d14" for="edge" attr.name="truncate" attr.type="string" />
+  <key id="d13" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d12" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d11" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d10" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d9" for="edge" attr.name="description" attr.type="string" />
+  <key id="d8" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d7" for="node" attr.name="id" attr.type="string" />
+  <key id="d6" for="node" attr.name="truncate" attr.type="string" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Network Telemetry">
+      <data key="d0">Network Telemetry</data>
+      <data key="d1">method</data>
+      <data key="d2">Aggregated and analyzed in real-time by an AI-driven Security Information and Event Management (SIEM) platform to detect anomalous traffic patterns indicative of advanced persistent threats (APTs).</data>
+      <data key="d3">doc-959250d1ed37c3156b274431076a626a-chunk-001&lt;SEP&gt;doc-18c5c9d771d17173652bfefcdad72f5d-chunk-003</data>
+      <data key="d4">2026-ELECTRO-MASTER.pdf</data>
+      <data key="d5">1781331214</data>
+      <data key="d6" />
+      <data key="d7">Network Telemetry</data>
+    </node>
+    <node id="Automated Test Suites">
+      <data key="d0">Automated Test Suites</data>
+      <data key="d1">method</data>
+      <data key="d2">Automated test suites execute over 10,000 unit and integration tests nightly, preventing regressions and maintaining code quality.</data>
+      <data key="d3">doc-959250d1ed37c3156b274431076a626a-chunk-004&lt;SEP&gt;doc-18c5c9d771d17173652bfefcdad72f5d-chunk-003</data>
+      <data key="d4">2026-ELECTRO-MASTER.pdf</data>
+      <data key="d5">1781331214</data>
+      <data key="d6" />
+      <data key="d7">Automated Test Suites</data>
+    </node>
+    <node id="USDA">
+      <data key="d0">USDA</data>
+      <data key="d1">organization</data>
+      <data key="d2">A federal agency responsible for providing equal opportunities in employment and lending.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Food and Nutrition Service">
+      <data key="d0">Food and Nutrition Service</data>
+      <data key="d1">organization</data>
+      <data key="d2">The department within USDA that oversees food assistance programs, including the Commodity Supplemental Food Program (CSFP).</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Park Office Center">
+      <data key="d0">Park Office Center</data>
+      <data key="d1">location</data>
+      <data key="d2">A facility owned by USDA that serves as a center for food and nutrition services.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Laura Castro">
+      <data key="d0">Laura Castro</data>
+      <data key="d1">person</data>
+      <data key="d2">The Director of the Food Distribution Division at USDA.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="NERO, SERO, SWRO, WRO">
+      <data key="d0">NERO, SERO, SWRO, WRO</data>
+      <data key="d1">organization</data>
+      <data key="d2">Four Regional Offices of USDA's Food and Nutrition Service that oversee various regions in the United States.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Maro, MPRO, MWRO">
+      <data key="d0">Maro, MPRO, MWRO</data>
+      <data key="d1">organization</data>
+      <data key="d2">Three Regional Offices of USDA's Food and Nutrition Service that oversee various regions in the United States.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Hawaii">
+      <data key="d0">Hawaii</data>
+      <data key="d1">location</data>
+      <data key="d2">A state with separate income limits for CSFP participants due to its unique economic conditions.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Alaska">
+      <data key="d0">Alaska</data>
+      <data key="d1">location</data>
+      <data key="d2">A state with separate income limits for CSFP participants due to its unique economic conditions.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Food Distribution Division">
+      <data key="d0">Food Distribution Division</data>
+      <data key="d1">organization</data>
+      <data key="d2">A department within USDA responsible for overseeing food distribution programs.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-000</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Federal Poverty Guidelines">
+      <data key="d0">Federal Poverty Guidelines</data>
+      <data key="d1">concept</data>
+      <data key="d2">Guidelines for determining the poverty level of households.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Household Size">
+      <data key="d0">Household Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The number of people living in a household used to determine their annual income threshold.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Annual">
+      <data key="d0">Annual</data>
+      <data key="d1">method</data>
+      <data key="d2">The yearly income of a household, used as a threshold for determining eligibility for certain programs.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Monthly">
+      <data key="d0">Monthly</data>
+      <data key="d1">method</data>
+      <data key="d2">The monthly income of a household, calculated by dividing the annual income by 12.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Weekly">
+      <data key="d0">Weekly</data>
+      <data key="d1">method</data>
+      <data key="d2">The weekly income of a household, calculated by dividing the annual or monthly income by 7.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="CSFP State agencies">
+      <data key="d0">CSFP State agencies</data>
+      <data key="d1">organization</data>
+      <data key="d2">Government organizations responsible for implementing the Special Supplemental Nutrition Program for Women, Infants and Children (WIC) and other related programs in their respective states.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Elderly - 130%">
+      <data key="d0">Elderly - 130%</data>
+      <data key="d1">concept</data>
+      <data key="d2">A measure of household income used to determine eligibility for certain programs for older adults.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="Children - 185%">
+      <data key="d0">Children - 185%</data>
+      <data key="d1">concept</data>
+      <data key="d2">A measure of household income used to determine eligibility for certain programs for children.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="HAWAII*">
+      <data key="d0">HAWAII*</data>
+      <data key="d1">location</data>
+      <data key="d2">A U.S. state.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="ALASKA*">
+      <data key="d0">ALASKA*</data>
+      <data key="d1">location</data>
+      <data key="d2">A U.S. state.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="2,790">
+      <data key="d0">2,790</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="644">
+      <data key="d0">644</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="30,170">
+      <data key="d0">30,170</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="55,815">
+      <data key="d0">55,815</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="4,652">
+      <data key="d0">4,652</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="1,074">
+      <data key="d0">1,074</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="39,221">
+      <data key="d0">39,221</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="3,269">
+      <data key="d0">3,269</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="755">
+      <data key="d0">755</data>
+      <data key="d1">data</data>
+      <data key="d2">A specific value used to determine household income thresholds.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="6……….">
+      <data key="d0">6……….</data>
+      <data key="d1">other</data>
+      <data key="d2">A placeholder for an unspecified or unclear entity, requiring further disambiguation.</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="WIC State agency">
+      <data key="d0">WIC State agency</data>
+      <data key="d3">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d2">relationship_description: CSFP State agencies and WIC State agencies must implement the adjusted income guidelines for elderly applicants immediately upon receipt.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">income-guidelines.pdf</data>
+      <data key="d5">1781978550</data>
+      <data key="d6" />
+    </node>
+    <node id="AGs">
+      <data key="d0">AGs</data>
+      <data key="d1">organization</data>
+      <data key="d2">Government Agencies responsible for assessing income and assigning allotments to applicants.&lt;SEP&gt;AGs refer to Authorized Representatives, which are individuals or entities authorized to act on behalf of another person or organization in certain situations.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="County Agency">
+      <data key="d0">County Agency</data>
+      <data key="d1">organization</data>
+      <data key="d2">The entity responsible for recalculating average income, informing AGs of used income amounts, and verifying changes in medical expenses.&lt;SEP&gt;Local government agencies responsible for administering SNAP and providing benefits</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1782005343</data>
+      <data key="d6" />
+      <data key="d7">County Agency</data>
+    </node>
+    <node id="Contract or Self-Employment AGs">
+      <data key="d0">Contract or Self-Employment AGs</data>
+      <data key="d1">organization</data>
+      <data key="d2">AGs deriving income from contracts or self-employment that span less than a year are required to average their annual income over twelve months.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="School Employees">
+      <data key="d0">School Employees</data>
+      <data key="d1">organization</data>
+      <data key="d2">A subset of Contract or Self-Employment AGs, including employees from educational institutions.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Share Croppers">
+      <data key="d0">Share Croppers</data>
+      <data key="d1">organization</data>
+      <data key="d2">A subset of Contract or Self-Employment AGs, engaging in sharecropping practices.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Migrant Farm Workers">
+      <data key="d0">Migrant Farm Workers</data>
+      <data key="d1">organization</data>
+      <data key="d2">A subset of Contract or Self-Employment AGs, exempt from income averaging due to seasonal and migratory work patterns.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Excluded Vendor Payments">
+      <data key="d0">Excluded Vendor Payments</data>
+      <data key="d1">concept</data>
+      <data key="d2">Certain payments, such as those covered by educational income, that are excluded from income deductions.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Allowable Medical Expenses">
+      <data key="d0">Allowable Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A subset of expenses that can be deducted when verified or reasonably anticipated based on medical conditions and insurance coverage.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Public or Private Insurance Coverage">
+      <data key="d0">Public or Private Insurance Coverage</data>
+      <data key="d1">concept</data>
+      <data key="d2">A factor in determining the deductibility of medical expenses, considering reimbursement amounts and verification processes.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Administrative Code">
+      <data key="d0">Administrative Code</data>
+      <data key="d1">organization</data>
+      <data key="d2">The codified regulations governing income assessments, allotments, and deductions for AGs.&lt;SEP&gt;A set of rules and regulations governing the Ohio Department of Job and Family Services, including the calculation of gross and net income for AGs.&lt;SEP&gt;The Administrative Code is a compilation of rules and regulations that govern various aspects of government operations.&lt;SEP&gt;A set of rules and guidelines governing the administration of various programs, including SNAP</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-003&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Excluded Income">
+      <data key="d0">Excluded Income</data>
+      <data key="d1">concept</data>
+      <data key="d2">Certain income types that are excluded from deductions, including educational income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Allowed Medical Expenses">
+      <data key="d0">Allowed Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A subset of medical expenses that can be deducted when verified or reasonably anticipated based on medical conditions and insurance coverage.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Vendor Payments">
+      <data key="d0">Vendor Payments</data>
+      <data key="d1">concept</data>
+      <data key="d2">Certain payments that are considered excluded income, including those covered by educational income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Reimbursable Medical Expenses">
+      <data key="d0">Reimbursable Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A subset of medical expenses that can be deducted only within thirty days of receiving verification of the amount of reimbursement.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Federally Authorized Demonstration Projects">
+      <data key="d0">Federally Authorized Demonstration Projects</data>
+      <data key="d1">organization</data>
+      <data key="d2">Projects that allow for direct cash payments to be approved, replacing excluded vendor payments.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-001</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="AG">
+      <data key="d0">AG</data>
+      <data key="d1">organization</data>
+      <data key="d2">Government agencies responsible for determining eligibility and providing benefits under SNAP&lt;SEP&gt;A recipient of SNAP benefits, standing for "assistance group."&lt;SEP&gt;Government-assisted group of individuals with a shared living arrangement, eligible for SNAP benefits.&lt;SEP&gt;AG stands for Authorized Representative, which refers to an individual or entity authorized to act on behalf of another person or organization in certain situations.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-000&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-003&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1782005343</data>
+      <data key="d6" />
+      <data key="d7">AG</data>
+    </node>
+    <node id="SNAP">
+      <data key="d0">SNAP</data>
+      <data key="d1">program</data>
+      <data key="d2">The Supplemental Nutrition Assistance Program, a government initiative providing financial assistance for food purchases to eligible individuals and families.&lt;SEP&gt;Supplemental Nutrition Assistance Program, a government-funded food assistance program</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Income">
+      <data key="d0">Net Income</data>
+      <data key="d1">concept</data>
+      <data key="d2">The amount of income remaining after all applicable deductions have been subtracted from an AG's monthly income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Day of the Month">
+      <data key="d0">Day of the Month</data>
+      <data key="d1">event</data>
+      <data key="d2">The specific date on which an AG applies for benefits.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-6-09">
+      <data key="d0">Rule 5101:4-6-09</data>
+      <data key="d1">document</data>
+      <data key="d2">A regulation governing the determination of eligibility for destitute AGs.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Cents">
+      <data key="d0">Cents</data>
+      <data key="d1">concept</data>
+      <data key="d2">One-hundredth of a dollar.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Mandatory Verifications">
+      <data key="d0">Mandatory Verifications</data>
+      <data key="d1">concept</data>
+      <data key="d2">Documents and evidence required to verify an AG's eligibility</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Ohio Administrative Code">
+      <data key="d0">Ohio Administrative Code</data>
+      <data key="d1">content</data>
+      <data key="d2">The official codification of administrative rules and regulations in Ohio, governing various aspects of public assistance programs.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-4-31 Food assistance: anticipating income.">
+      <data key="d0">Rule 5101:4-4-31 Food assistance: anticipating income.</data>
+      <data key="d1">content</data>
+      <data key="d2">A specific rule within the Ohio Administrative Code addressing the calculation of anticipated income for food assistance recipients.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="county agency">
+      <data key="d0">county agency</data>
+      <data key="d1">organization</data>
+      <data key="d2">A local administrative body responsible for implementing the SNAP program in their jurisdiction.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="past income">
+      <data key="d0">past income</data>
+      <data key="d1">concept</data>
+      <data key="d2">Prior income received by an individual or group, which may be used as a basis for anticipating future income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="certification period">
+      <data key="d0">certification period</data>
+      <data key="d1">event</data>
+      <data key="d2">The time frame during which an individual's or group's eligibility and benefit levels are assessed and determined.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="destitute AGs">
+      <data key="d0">destitute AGs</data>
+      <data key="d1">person</data>
+      <data key="d2">A subset of individuals or groups receiving SNAP benefits who meet specific financial need criteria.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Income Standard">
+      <data key="d0">Gross Income Standard</data>
+      <data key="d1">concept</data>
+      <data key="d2">The minimum monthly income required for an AG to be ineligible for SNAP benefits.&lt;SEP&gt;The Gross Income Standard refers to a threshold above which an individual or organization is ineligible for SNAP benefits.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Income Standard">
+      <data key="d0">Net Income Standard</data>
+      <data key="d1">concept</data>
+      <data key="d2">The maximum amount of net income allowed for an AG to receive full benefits under the SNAP program.&lt;SEP&gt;The net income standard refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Excess Medical Deduction">
+      <data key="d0">Excess Medical Deduction</data>
+      <data key="d1">concept</data>
+      <data key="d2">A deduction for medical expenses exceeding $35 per month.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Dependent Care Expenses">
+      <data key="d0">Dependent Care Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">The monthly costs of caring for dependents, such as children or elderly relatives.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Legally Obligated Child Support Payments">
+      <data key="d0">Legally Obligated Child Support Payments</data>
+      <data key="d1">concept</data>
+      <data key="d2">The required monthly payments for child support as determined by the Administrative Code.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Standard Homeless Shelter Deduction Amount">
+      <data key="d0">Standard Homeless Shelter Deduction Amount</data>
+      <data key="d1">concept</data>
+      <data key="d2">The maximum amount allowed for homeless shelter costs, which can be deducted from the AG's monthly income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Excess Shelter Cost">
+      <data key="d0">Excess Shelter Cost</data>
+      <data key="d1">concept</data>
+      <data key="d2">The remaining amount of shelter expenses after deducting 50% of the AG's monthly income, which can be deducted from the AG's monthly income.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Food Assistance Certification Handbook">
+      <data key="d0">Food Assistance Certification Handbook</data>
+      <data key="d1">content</data>
+      <data key="d2">A document containing guidelines and instructions for certifying food assistance benefits, including the Basis of Coupon Issuance Tables.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-003</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="snap">
+      <data key="d0">snap</data>
+      <data key="d1">concept</data>
+      <data key="d2">Snap refers to the Supplemental Nutrition Assistance Program, which provides financial assistance for food purchases to eligible individuals and families.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-2-02">
+      <data key="d0">Rule 5101:4-2-02</data>
+      <data key="d1">concept</data>
+      <data key="d2">Rule 5101:4-2-02 refers to a specific provision in the Administrative Code that governs SNAP eligibility determinations.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-4-31">
+      <data key="d0">Rule 5101:4-4-31</data>
+      <data key="d1">concept</data>
+      <data key="d2">Rule 5101:4-4-31 refers to a specific provision in the Administrative Code that governs how "one-time-only" expenses are handled for AGs.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-7-01">
+      <data key="d0">Rule 5101:4-7-01</data>
+      <data key="d1">concept</data>
+      <data key="d2">Rule 5101:4-7-01 refers to a specific provision in the Administrative Code that governs how changes to AG medical expenses are handled.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Monthly Income">
+      <data key="d0">Gross Monthly Income</data>
+      <data key="d1">concept</data>
+      <data key="d2">Gross monthly income refers to an individual's or organization's total income before deductions and taxes are applied.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Monthly Income">
+      <data key="d0">Net Monthly Income</data>
+      <data key="d1">concept</data>
+      <data key="d2">Net monthly income refers to an individual's or organization's total income after deductions and taxes are applied.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Gross Income Standard">
+      <data key="d0">SNAP One Hundred Thirty Percent Gross Income Standard</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent gross income standard refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="One-time-only Medical Expenses">
+      <data key="d0">One-time-only Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">One-time-only medical expenses refer to medical expenses that are incurred only once, rather than on an ongoing basis.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-1-03">
+      <data key="d0">Rule 5101:4-1-03</data>
+      <data key="d1">concept</data>
+      <data key="d2">Rule 5101:4-1-03 refers to a specific provision in the Administrative Code that defines elderly or disabled members for purposes of SNAP eligibility determinations.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Supplemental Nutrition Assistance Program (SNAP)">
+      <data key="d0">Supplemental Nutrition Assistance Program (SNAP)</data>
+      <data key="d1">concept</data>
+      <data key="d2">SNAP refers to a program that provides financial assistance for food purchases to eligible individuals and families.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Certification Period">
+      <data key="d0">Certification Period</data>
+      <data key="d1">concept</data>
+      <data key="d2">A certification period refers to a specific time frame during which an individual or organization is certified as eligible for certain benefits, such as SNAP.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Income Standard for the Appropriate AG Size">
+      <data key="d0">Gross Income Standard for the Appropriate AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross income standard for the appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Income Standard for the Appropriate AG Size">
+      <data key="d0">Net Income Standard for the Appropriate AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net income standard for the appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Gross Income or Net Income Standard">
+      <data key="d0">SNAP One Hundred Thirty Percent Gross Income or Net Income Standard</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent gross income or net income standard refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Rule 5101:4-2-02 of the Administrative Code">
+      <data key="d0">Rule 5101:4-2-02 of the Administrative Code</data>
+      <data key="d1">concept</data>
+      <data key="d2">Rule 5101:4-2-02 refers to a specific provision in the Administrative Code that governs SNAP eligibility determinations for AGs who are elderly or disabled members.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="One-Time-Only Medical Expenses">
+      <data key="d0">One-Time-Only Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">One-time-only medical expenses refer to medical expenses incurred only once, rather than on an ongoing basis.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Net Income Standard">
+      <data key="d0">SNAP One Hundred Thirty Percent Net Income Standard</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent net income standard refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Monthly Income of AG Size">
+      <data key="d0">Gross Monthly Income of AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross monthly income of an appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Monthly Income of AG Size">
+      <data key="d0">Net Monthly Income of AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net monthly income of an appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Gross Income Standard for Appropriate AG Size">
+      <data key="d0">SNAP Gross Income Standard for Appropriate AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP gross income standard for an appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Net Income Standard for Appropriate AG Size">
+      <data key="d0">SNAP Net Income Standard for Appropriate AG Size</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP net income standard for an appropriate AG size refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Certification Period for AG Medical Expenses">
+      <data key="d0">Certification Period for AG Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A certification period refers to a specific time frame during which an individual or organization is certified as eligible for certain benefits, such as SNAP.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Income Standard for AG Size of 1-2 People">
+      <data key="d0">Gross Income Standard for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross income standard for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Income Standard for AG Size of 1-2 People">
+      <data key="d0">Net Income Standard for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net income standard for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 3 or More People">
+      <data key="d0">SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent gross income standard for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 3 or More People">
+      <data key="d0">SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent net income standard for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Monthly Income for AG Size of 1-2 People">
+      <data key="d0">Gross Monthly Income for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross monthly income for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Monthly Income for AG Size of 1-2 People">
+      <data key="d0">Net Monthly Income for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net monthly income for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Gross Income Standard for Appropriate AG Size for 3 or More People">
+      <data key="d0">SNAP Gross Income Standard for Appropriate AG Size for 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP gross income standard for an appropriate AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Net Income Standard for Appropriate AG Size for 3 or More People">
+      <data key="d0">SNAP Net Income Standard for Appropriate AG Size for 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP net income standard for an appropriate AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Certification Period for AG Size of 1-2 People Medical Expenses">
+      <data key="d0">Certification Period for AG Size of 1-2 People Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A certification period refers to a specific time frame during which an individual or organization is certified as eligible for certain benefits, such as SNAP.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Income Standard for AG Size of 3 or More People">
+      <data key="d0">Gross Income Standard for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross income standard for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Income Standard for AG Size of 3 or More People">
+      <data key="d0">Net Income Standard for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net income standard for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 1-2 People">
+      <data key="d0">SNAP One Hundred Thirty Percent Gross Income Standard for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent gross income standard for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 1-2 People">
+      <data key="d0">SNAP One Hundred Thirty Percent Net Income Standard for AG Size of 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP one hundred thirty percent net income standard for an AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Gross Monthly Income for AG Size of 3 or More People">
+      <data key="d0">Gross Monthly Income for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The gross monthly income for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Net Monthly Income for AG Size of 3 or More People">
+      <data key="d0">Net Monthly Income for AG Size of 3 or More People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The net monthly income for an AG size of 3 or more people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Gross Income Standard for Appropriate AG Size for 1-2 People">
+      <data key="d0">SNAP Gross Income Standard for Appropriate AG Size for 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP gross income standard for an appropriate AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="SNAP Net Income Standard for Appropriate AG Size for 1-2 People">
+      <data key="d0">SNAP Net Income Standard for Appropriate AG Size for 1-2 People</data>
+      <data key="d1">concept</data>
+      <data key="d2">The SNAP net income standard for an appropriate AG size of 1-2 people refers to a threshold above which an individual or organization is ineligible for SNAP benefits, taking into account deductions and taxes, based on their household size.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Certification Period for AG Size of 3 or More People Medical Expenses">
+      <data key="d0">Certification Period for AG Size of 3 or More People Medical Expenses</data>
+      <data key="d1">concept</data>
+      <data key="d2">A certification period refers to a specific time frame during which an individual or organization is certified as eligible for certain benefits, such as SNAP.</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Recipient's Medical Condition">
+      <data key="d0">Recipient's Medical Condition</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d2">Highlights the relationship between a recipient's medical condition, public or private insurance coverage, and current verified medical expenses.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="Authorized Representative (AG)">
+      <data key="d0">Authorized Representative (AG)</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d2">Establishes that AGs are subject to the rules and regulations outlined in the Administrative Code.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995138</data>
+      <data key="d6" />
+    </node>
+    <node id="AG (Authorized Representative)">
+      <data key="d0">AG (Authorized Representative)</data>
+      <data key="d3">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d2">**AG (Authorized Representative), County Agency**
+
+The AG (Authorized Representative) interacts with the County Agency in various aspects related to the determination of eligibility for certain programs. According to Rule 5101:4-1-03, the AG's interaction with the County Agency is crucial in determining eligibility based on definitions of elderly or disabled members.
+
+In terms of income standards, the AG's interaction with the County Agency involves gross monthly income and net monthly income standards for the appropriate AG size. Specifically, Rule 5101:4-2-02 governs how AGs are subject to different rules and regulations regarding SNAP eligibility as determined by the County Agency. 
+
+The AG's interaction with the County Agency also extends to handling changes in medical expenses during certification periods, governed by Rule 5101:4-7-01. Additionally, the Administrative Code outlines the expected behavior of AGs when interacting with the County Agency regarding SNAP eligibility determinations and gross/net income standards.
+
+Moreover, the AG's handling of "one-time-only" expenses is governed by Rule 5101:4-4-31. The interaction between the AG and the County Agency regarding changes to medical expenses during certification periods highlights the importance of clear communication in determining eligibility for certain programs.
+
+In summary, the relationship between the AG (Authorized Representative) and the County Agency is multifaceted and involves various aspects of program eligibility determination, income standards, and administrative guidelines.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">5101$4-4-31_20260401.pdf</data>
+      <data key="d5">1781995205</data>
+      <data key="d6" />
+    </node>
+    <edge source="Federal Poverty Guidelines" target="CSFP State agencies">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies must implement the adjusted income guidelines for elderly applicants immediately upon receipt.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Federal Poverty Guidelines" target="HAWAII*">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies in HAWAII must implement the adjusted guidelines at the same time that the WIC State agency implements the adjusted guidelines in WIC.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Federal Poverty Guidelines" target="ALASKA*">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies in ALASKA must implement the adjusted guidelines at the same time that the WIC State agency implements the adjusted guidelines in WIC.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="CSFP State agencies" target="HAWAII*">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies in HAWAII must implement the adjusted guidelines at the same time that the WIC State agency implements the adjusted guidelines in WIC.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="CSFP State agencies" target="ALASKA*">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies in ALASKA must implement the adjusted guidelines at the same time that the WIC State agency implements the adjusted guidelines in WIC.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="CSFP State agencies" target="WIC State agency">
+      <data key="d8">1.0</data>
+      <data key="d9">relationship_description: CSFP State agencies and WIC State agencies must implement the adjusted income guidelines for elderly applicants immediately upon receipt.</data>
+      <data key="d10">guideline,relationship_keywords: implement</data>
+      <data key="d11">doc-d1514e5da06027bcdd1eb6d4c1a654ab-chunk-001</data>
+      <data key="d12">income-guidelines.pdf</data>
+      <data key="d13">1781978550</data>
+      <data key="d14" />
+    </edge>
+    <edge source="County Agency" target="SNAP">
+      <data key="d8">1.0</data>
+      <data key="d9">Responsible for manually calculating monthly allotments, initial month's benefits, and applying income standards for destitute AGs.</data>
+      <data key="d10">Benefit Calculation</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="County Agency" target="Administrative Code">
+      <data key="d8">2.0</data>
+      <data key="d9">Outlines the relationship between the County Agency and the Administrative Code, highlighting how the Code regulates their interactions.&lt;SEP&gt;Governed by rules and guidelines in the Administrative Code, which outline procedures for determining eligibility and providing benefits</data>
+      <data key="d10">Regulation Application,regulatory_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="County Agency" target="AG (Authorized Representative)">
+      <data key="d8">18.0</data>
+      <data key="d9">**AG (Authorized Representative), County Agency**
+
+The AG (Authorized Representative) interacts with the County Agency in various aspects related to the determination of eligibility for certain programs. According to Rule 5101:4-1-03, the AG's interaction with the County Agency is crucial in determining eligibility based on definitions of elderly or disabled members.
+
+In terms of income standards, the AG's interaction with the County Agency involves gross monthly income and net monthly income standards for the appropriate AG size. Specifically, Rule 5101:4-2-02 governs how AGs are subject to different rules and regulations regarding SNAP eligibility as determined by the County Agency. 
+
+The AG's interaction with the County Agency also extends to handling changes in medical expenses during certification periods, governed by Rule 5101:4-7-01. Additionally, the Administrative Code outlines the expected behavior of AGs when interacting with the County Agency regarding SNAP eligibility determinations and gross/net income standards.
+
+Moreover, the AG's handling of "one-time-only" expenses is governed by Rule 5101:4-4-31. The interaction between the AG and the County Agency regarding changes to medical expenses during certification periods highlights the importance of clear communication in determining eligibility for certain programs.
+
+In summary, the relationship between the AG (Authorized Representative) and the County Agency is multifaceted and involves various aspects of program eligibility determination, income standards, and administrative guidelines.</data>
+      <data key="d10">eligibility_keywords,interaction_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995205</data>
+      <data key="d14" />
+    </edge>
+    <edge source="County Agency" target="AG">
+      <data key="d8">2.0</data>
+      <data key="d9">Provides benefits to eligible AGs, including SNAP allotments and initial month's benefits.</data>
+      <data key="d10">Benefit Provision</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1782000558</data>
+      <data key="d14" />
+      <data key="d15">AG</data>
+      <data key="d16">County Agency</data>
+    </edge>
+    <edge source="Public or Private Insurance Coverage" target="Recipient's Medical Condition">
+      <data key="d8">1.0</data>
+      <data key="d9">Highlights the relationship between a recipient's medical condition, public or private insurance coverage, and current verified medical expenses.</data>
+      <data key="d10">health_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Administrative Code" target="SNAP">
+      <data key="d8">1.0</data>
+      <data key="d9">Governed by rules and guidelines in the Administrative Code, which outline procedures for determining eligibility and providing benefits</data>
+      <data key="d10">Regulation Application</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Administrative Code" target="AG">
+      <data key="d8">5.0</data>
+      <data key="d9">Defines the relationship between the Administrative Code and AG, highlighting how the Code governs the actions of Authorized Representatives.&lt;SEP&gt;Governed by rules and guidelines in the Administrative Code, which outline procedures for determining eligibility and providing benefits&lt;SEP&gt;Determines eligibility by applying procedures in rule 5101:4-6-09 of the Administrative Code&lt;SEP&gt;Verifies eligibility by applying procedures in rule 5101:4-6-09 of the Administrative Code</data>
+      <data key="d10">Eligibility Determination,Eligibility Verification,Regulation Application,governance_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Administrative Code" target="Authorized Representative (AG)">
+      <data key="d8">1.0</data>
+      <data key="d9">Establishes that AGs are subject to the rules and regulations outlined in the Administrative Code.</data>
+      <data key="d10">governance_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="AG" target="SNAP">
+      <data key="d8">3.0</data>
+      <data key="d9">SNAP recipients like AG are eligible for benefits through the Supplemental Nutrition Assistance Program.&lt;SEP&gt;Used for calculating monthly income, rounding down to the nearest whole dollar by dropping all cents.&lt;SEP&gt;Determines initial month's benefits based on the day of the month AGs apply for benefits</data>
+      <data key="d10">Benefit Calculation,Eligible for,Rounding Techniques</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-004&lt;SEP&gt;doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="AG" target="county agency">
+      <data key="d8">2.0</data>
+      <data key="d9">The county agency is responsible for handling the SNAP applications and determining eligibility of individuals or groups, such as AG.&lt;SEP&gt;The county agency handles the SNAP applications and determines eligibility of individuals or groups like AG.</data>
+      <data key="d10">Handles</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995205</data>
+      <data key="d14" />
+    </edge>
+    <edge source="AG" target="certification period">
+      <data key="d8">1.0</data>
+      <data key="d9">This rule and its guidelines apply specifically to individuals or groups like AG during their certification period for SNAP benefits.</data>
+      <data key="d10">Applies to</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995205</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Ohio Administrative Code" target="Rule 5101:4-4-31 Food assistance: anticipating income.">
+      <data key="d8">2.0</data>
+      <data key="d9">This rule within the Ohio Administrative Code regulates how to calculate anticipated income for food assistance recipients in accordance with SNAP guidelines.&lt;SEP&gt;The Ohio Administrative Code rule governing food assistance eligibility is directly applicable to the specific provisions outlined in Rule 5101:4-4-31.</data>
+      <data key="d10">Applies to,Regulates</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Rule 5101:4-4-31 Food assistance: anticipating income." target="past income">
+      <data key="d8">1.0</data>
+      <data key="d9">This rule specifically addresses how past income is considered when calculating anticipated income for food assistance recipients.</data>
+      <data key="d10">Applies to</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="county agency" target="past income">
+      <data key="d8">1.0</data>
+      <data key="d9">The county agency uses past income as an indicator of future income, but only if changes in income have not occurred or are not anticipated during the certification period.</data>
+      <data key="d10">Uses as indicator of</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="county agency" target="destitute AGs">
+      <data key="d8">1.0</data>
+      <data key="d9">The county agency has an exception when it comes to destitute AGs, who are not subject to the averaging of income as described in this rule.</data>
+      <data key="d10">Has exception for</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-000</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995138</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Gross Income Standard" target="AG (Authorized Representative)">
+      <data key="d8">1.0</data>
+      <data key="d9">Defines the relationship between the Gross Income Standard and AGs, highlighting that AGs are ineligible for SNAP benefits when their gross income exceeds this standard.</data>
+      <data key="d10">ineligibility_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995205</data>
+      <data key="d14" />
+    </edge>
+    <edge source="Net Income Standard" target="AG (Authorized Representative)">
+      <data key="d8">1.0</data>
+      <data key="d9">Highlights the relationship between the Net Income Standard and AGs, emphasizing that AGs are ineligible for SNAP benefits when their net income exceeds this standard.</data>
+      <data key="d10">ineligibility_keywords</data>
+      <data key="d11">doc-847c14f398ad031f8dee8be5972672e6-chunk-002</data>
+      <data key="d12">5101$4-4-31_20260401.pdf</data>
+      <data key="d13">1781995205</data>
+      <data key="d14" />
+    </edge>
+  </graph>
+</graphml>
